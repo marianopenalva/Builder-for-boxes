@@ -1,6 +1,6 @@
 # Builder for Boxes
 
-🇬🇧 [Read this in English](README.md)
+🇬🇧 [Read this in English](README.en.md)
 
 ![Versión](https://img.shields.io/badge/versi%C3%B3n-1.0.0-c0262d)
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-HPOS%20compatible-96588a)
